@@ -142,14 +142,14 @@ function initializeBridge() {
             }
 
             let unityLoader = document.createElement('script')
-            unityLoader.src = 'Build/38.loader.js'
+            unityLoader.src = 'Build/40.loader.js'
             unityLoader.onload = () => {
                 createUnityInstance(
                     CANVAS,
                     {
-                        dataUrl: 'Build/38.data',
-                        frameworkUrl: 'Build/38.framework.js',
-                        codeUrl: 'Build/38.wasm',
+                        dataUrl: 'Build/40.data',
+                        frameworkUrl: 'Build/40.framework.js',
+                        codeUrl: 'Build/40.wasm',
                         streamingAssetsUrl: 'StreamingAssets',
                         companyName: 'DefaultCompany',
                         productName: 'RE Soviet Shop',
